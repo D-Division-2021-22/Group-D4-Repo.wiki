@@ -27,3 +27,6 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |19.| For how long it should work? | atleast for 6hrs | constraint |
 |20.| Do you need any sensor to detect if the coins are stolen? | yes | function |
 |21.| what is the warttent of the machine? | 2 years | constraint |
+
+
+
