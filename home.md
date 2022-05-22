@@ -19,3 +19,4 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |11.| The machine should give the print of coins count ? | Yes | Function |
 |12.| How much machine can cost ? | Try to make it within Rs 3500 | Constraint |
 |13.| Coins count should be done only in rupees or other symbolic conversion ? | Only in rupees | function |
+|14.| 
