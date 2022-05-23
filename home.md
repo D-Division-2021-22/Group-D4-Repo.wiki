@@ -11,7 +11,7 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |3.| What should be the maximum weight of machine ? | Approximate of 3 kgs | Constraint |
 |4.| How many types of coins it should sort? | it should sort 1,2,5 and 10 rs coin | function |
 |5.| Do u need the machine should detect defected coins? | yes | function |   
-|6.| what type of material should be used to make the machine? | any type of material | objective |
+|6.| what type of material should be used to make the machine? | good material which is under the budget | objective |
 |7.| What should be the size of machine ? | 2 ft X 2 ft X 2 ft | Constraint |
 |8.| The machine should display the count on screen or a voice message ? | If possible both the features should be done in our budget | Function |
 |9.| Should the machine be user friendly ? | Yes | Objective |
