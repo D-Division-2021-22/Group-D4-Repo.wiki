@@ -1,4 +1,4 @@
- # 1.Problem defination
+ # 1.Problem definition
 ## ~Need statement:
 XYZ bank wants an automatic coin sorting and counting machine which can also be used in cash counters , hotels and donation boxes.
 
@@ -53,9 +53,48 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |5.| |
 
 
-Problem definition version 1.1:
+## Problem definition version 1.1:
 
 Design automatic , user friendly coin sorting machine which is portable and made of good quality materials. 
+
+# 1.4 Identify constraints 
+ ## step 1: prepare a list of design constraints
+      Table 4: Identified constraints 
+
+|SI.NO | Constraints |
+|------|-------------|
+| 1. | Machine should be of 3 kg |
+| 2. | Machine should be of size 2 cubic feet |
+| 3. | Cost of machine should be within 3500 rs |
+| 4. | Warranty should be of 2 years|
+|5.| | Coin count should be displayed within 3-4 minutes |
+|6.| Machine should work for 6-7 hours continuously | 
+
+## Problem definition version 2
+
+Design an automatic coin sorting machine which should sort coins accurately. volume should be of 2 cubic feet, should work for 6-7 hours continuously with 2 years warranty, display the count within 3-4 minutes and cost should be within 3,500 rs. |
+
+
+# 1.5 Establish Functions
+## Step 1: Prepare a list of design functions 
+### Table 5: Identified functions
+
+|Si.no | Functions |
+|------|-----------|
+|1. | Sort the coins |
+|2.| coins of rs 1,2,3,5,10 accurately |
+|3.| Indicate the process done with beep sound |
+|4.| Detect the defect coins with red light |
+|5.| Coins are stored accurately after sorting |
+|6.| |
+  
+# Problem definition version 1.3
+
+
+
+
+
+
  
 
 
