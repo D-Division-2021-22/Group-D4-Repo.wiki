@@ -82,7 +82,7 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 |Si.no | Functions |
 |------|-----------|
 |1. | Sort the coins |
-|2.| coins of rs 1,2,3,5,10 accurately |
+|2.| coins of rs 1,2,5,10 accurately |
 |3.| Indicate the process done with beep sound |
 |4.| Detect the defect coins with red light |
 |5.| Coins are stored accurately after sorting |
