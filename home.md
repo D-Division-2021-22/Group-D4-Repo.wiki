@@ -24,7 +24,7 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |16.| The machine should give the print of coins count ? | Yes | Function |
 |17.| How much machine can cost ? | Try to make it within Rs 3500 | Constraint |
 |18.| Coins count should be done only in rupees or other symbolic conversion ? | Only in rupees | function |
-|19.| For how long it should work? | at least for 6hrs | constraint |
+|19.| For how long it should work? | at least for 5hrs | constraint |
 |20.| what is the warranty of the machine? | 2 years | constraint | 
 
 
