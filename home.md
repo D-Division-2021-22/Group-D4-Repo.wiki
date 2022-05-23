@@ -76,8 +76,8 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 
 
 # 1.5 Establish Functions
-## Step 1: Prepare a list of design functions 
-### Table 5: Identified functions
+#####  Step 1: Prepare a list of design functions 
+     Table 5: Identified functions
 
 |Si.no | Functions |
 |------|-----------|
@@ -86,9 +86,11 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 |3.| Indicate the process done with beep sound |
 |4.| Detect the defect coins with red light |
 |5.| Coins are stored accurately after sorting |
-|6.| |
+|6.| Message displayed if coins are stolen |
+|7.| Coin values are displayed in rupees |
   
-# Problem definition version 1.3
+##  Problem definition version 1.3
+Design an automatic coin sorting machine which is user friendly,portable,of volume 2 cubic feet,cost within 3,500 and shpould work for 6-7 hours continuously.Machine should sort coin accurately, detect the defect in coins and display the value of coins.
 
 
 
