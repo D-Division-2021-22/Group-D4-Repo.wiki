@@ -65,21 +65,21 @@ Design automatic , user friendly coin sorting machine which is portable and made
 |------|-------------|
 | 1. | Machine should be of 3 kg |
 | 2. | Machine should be of size 2 cubic feet |
-| 3. | Cost of machine should be within 3500 rs |
+| 3. | Cost of machine should be within 3500 Rs |
 | 4. | Warranty should be of 2 years|
 |5.| | Coin count should be displayed within 3-4 minutes |
 |6.| Machine should work for 6-7 hours continuously | 
 
 ## Problem definition version 2
 
-Design an automatic coin sorting machine which should sort coins accurately. volume should be of 2 cubic feet, should work for 6-7 hours continuously with 2 years warranty, display the count within 3-4 minutes and cost should be within 3,500 rs. |
+Design an automatic coin sorting machine which should sort coins accurately. volume should be of 2 cubic feet, should work for 6-7 hours continuously with 2 years warranty, display the count within 3-4 minutes and cost should be within 3,500 Rs. |
 
 
 # 1.5 Establish Functions
 #####  Step 1: Prepare a list of design functions 
      Table 5: Identified functions
 
-|Si.no | Functions |
+|SL.No | Functions |
 |------|-----------|
 |1. | Sort the coins |
 |2.| coins of rs 1,2,5,10 accurately |
@@ -90,7 +90,7 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 |7.| Coin values are displayed in rupees |
   
 ##  Problem definition version 1.3
-Design an automatic coin sorting machine which is user friendly,portable,of volume 2 cubic feet,cost within 3,500 and shpould work for 6-7 hours continuously.Machine should sort coin accurately, detect the defect in coins and display the value of coins.
+Design an automatic coin sorting machine which is user friendly,portable,of volume 2 cubic feet,cost within 3,500 and should work for 6-7 hours continuously.Machine should sort coin accurately, detect the defect in coins and display the value of coins.
 
 
 
