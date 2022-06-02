@@ -9,23 +9,25 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |1.| Should the machine be automatic or manual ? | The machine should be automatic | Objective |
 |2.| The machine should be portable or fixed? | The machine should be portable | Objective |
 |3.| What should be the maximum weight of machine ? | Approximate of 3 kgs | Constraint |
-|4.| How many types of coins it should sort? | it should sort 1,2,5 and 10 rs coin | function |
-|5.| Do u need the machine to detect defected coins? | yes | function |   
-|6.| what type of material should be used to make the machine? | good material which is under the budget | objective |
-|7.| What should be the size of machine ? | 2 ft X 2 ft X 2 ft | Constraint |
-|8.| The machine should display the count on screen or a voice message ? | If possible both the features should be done in our budget | Function |
-|9.| Should the machine be user friendly ? | Yes | Objective |
-|10.| Do u need any space to store the coin? | yes | function |
-|11.| The machine should run on electricity or battery ? | The machine should run on electricity | Function |
-|12.| The count of coins should be displayed separately or total count on screen ? | Coins count should be displayed on screen separately with total count | Function |
-|13.| Do you need any sensor to detect if the coins are stolen? | yes | function |
-|14.| Do you require any other feature along with the machine ? | When the total count is displayed the multicolour lights should be on indicating the total count | Function |
-|15.| Time limit for displaying the coins count ? | It should display within 3-4 minutes | Constraint |
-|16.| The machine should give the print of coins count ? | Yes | Function |
-|17.| How much machine can cost ? | Try to make it within Rs 3500 | Constraint |
-|18.| Coins count should be done only in rupees or other symbolic conversion ? | Only in rupees | function |
-|19.| For how long it should work? | at least for 5hrs | constraint |
-|20.| what is the warranty of the machine? | 2 years | constraint | 
+|4.| Do u need the indication that the machine is on ? | yes it should indicate that the machine is on | function |
+|5.| How many types of coins it should sort? | it should sort 1,2,5 and 10 rs coin | function |
+|6.| Do u need the machine to detect defected coins? | yes | function |   
+|7.| what type of material should be used to make the machine? | good material which is under the budget | objective |
+|8.| What should be the size of machine ? | 2 ft X 2 ft X 2 ft | Constraint |
+|9.| The machine should display the count on screen or a voice message ? | If possible both the features should be done in our budget | Function |
+|10.| Should the machine be user friendly ? | Yes | Objective |
+|11.| Do u need any space to store the coin? | yes | function |
+|12.| The machine should run on electricity or battery ? | The machine should run on electricity | Function |
+|13.| The count of coins should be displayed separately or total count on screen ? | Coins count should be displayed on screen separately with total count | Function |
+|14.| Do you need any sensor to detect if the coins are stolen? | yes | function |
+|15.| Do you require any other feature along with the machine ? | When the total count is displayed the multicolour lights should be on indicating the total count | Function | 
+|16.| Do u need that machine should indicate when storing box is full ?| yes it should indicate when the storing box is full | function | 
+|17.| Time limit for displaying the coins count ? | It should display within 3-4 minutes | Constraint |
+|18.| The machine should give the print of coins count ? | Yes | Function |
+|19.| How much machine can cost ? | Try to make it within Rs 3500 | Constraint |
+|20.| Coins count should be done only in rupees or other symbolic conversion ? | Only in rupees | function |
+|21.| For how long it should work? | at least for 5hrs | constraint |
+|22.| what is the warranty of the machine? | 2 years | constraint | 
 
 
 
@@ -50,12 +52,12 @@ XYZ bank wants an automatic coin sorting and counting machine which can also be 
 |2.| Machine should be portable |
 |3.| Machine should be user friendly |
 |4.| Material should be of good quality |
-|5.| |
+
 
 
 ## Problem definition version 1.1:
 
-Design automatic , user friendly coin sorting machine which is portable and made of good quality materials. 
+Design an automatic , user friendly coin sorting machine which is portable and made of good quality materials. 
 
 # 1.4 Identify constraints 
  ## step 1: prepare a list of design constraints
@@ -67,8 +69,8 @@ Design automatic , user friendly coin sorting machine which is portable and made
 | 2. | Machine should be of size 2 cubic feet |
 | 3. | Cost of machine should be within 3500 Rs |
 | 4. | Warranty should be of 2 years|
-|5.| | Coin count should be displayed within 3-4 minutes |
-|6.| Machine should work for 6-7 hours continuously | 
+| 5. | Coin count should be displayed within 3-4 minutes |
+| 6. | Machine should work for 6-7 hours continuously | 
 
 ## Problem definition version 2
 
@@ -79,9 +81,9 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 #####  Step 1: Prepare a list of design functions 
      Table 5: Identified functions
 
-|SL.No | Functions |
+|SI.No | Functions |
 |------|-----------|
-|1. | Sort the coins |
+|1.| Sort the coins |
 |2.| coins of rs 1,2,5,10 accurately |
 |3.| Indicate the process done with beep sound |
 |4.| Detect the defect coins with red light |
@@ -90,7 +92,7 @@ Design an automatic coin sorting machine which should sort coins accurately. vol
 |7.| Coin values are displayed in rupees |
   
 ##  Problem definition version 1.3
-Design an automatic coin sorting machine which is user friendly,portable,of volume 2 cubic feet,cost within 3,500 and should work for 6-7 hours continuously.Machine should sort coin accurately, detect the defect in coins and display the value of coins.
+Design an automatic coin sorting machine which is user friendly, portable, of volume 2 cubic feet, cost within 3,500 and should work for 6-7 hours continuously Machine should sort coin accurately, detect the defect in coins and display the value of coins.
 
 
 
