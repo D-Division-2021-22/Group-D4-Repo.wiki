@@ -71,18 +71,27 @@ Formula : Inclined force = (m)*(g)*Sin(theta)
 According to our design we require an electric vibrator motor to vibrate the container box where coins get vibrated and releasing of coins takes place. Hence there is no rotary motion. As per our model we are using the electric vibrator motor of following specifications:
 
 ~ SPEED(rpm) = 1200rpm
+
 ~ VOLTAGE =5v
+
 ~ CURRENT=35mA
 
 ADAPATOR SELECTION
 ~ Current through Arduino is 200mA
+
 ~ Current through one IR sensor is 200mA
+
 ~ Current through LCD is 2mA
-~ Current through vibrator motor is 35mA 
-TOTAL CURRENT = (200+200*3+2+35)*1.5
+
+~ Current through vibrator motor is 35mA
+ 
+     TOTAL CURRENT = (200+200*3+2+35)*1.5
               = 247*1.5
               =837.5mA
-____ADAPATOR NEEDAD FOR ACTUATORE IS 5V AND 1AMPS______
+
+
+
+____ADAPATOR NEEDAD IS 5V AND 1AMPS______
 
 
 
