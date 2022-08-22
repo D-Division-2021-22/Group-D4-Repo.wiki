@@ -22,14 +22,17 @@
 CALCULATIONS:
 
 1.Mass of 1rs coin = 4.85g
+
                            for ten 1rs coin =40.85                                                                                                              
                 total mass of ten 1rs coins=48.5g
 
 2.Mass of 5rs coin = 9g
+
                           for ten 5rs coin =9*10
                    total mass of ten 5rs coins=90g
 
 3.Mass of 10rs coin = 7.74g
+
                            for ten 10rs coin =7.74*10
                   total mass of ten 10rs coins=77.4g
                                                                                                                                                      
@@ -77,6 +80,7 @@ According to our design we require an electric vibrator motor to vibrate the con
 ~ CURRENT=35mA
 
 ADAPATOR SELECTION
+
 ~ Current through Arduino is 200mA
 
 ~ Current through one IR sensor is 200mA
