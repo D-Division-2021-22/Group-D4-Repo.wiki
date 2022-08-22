@@ -26,40 +26,26 @@ CALCULATIONS:
                 total mass of ten 1rs coins=48.5g
 
 2.Mass of 5rs coin = 9g
-                    for ten 5rs coin =9*10
+                          for ten 5rs coin =9*10
                    total mass of ten 5rs coins=90g
 
 3.Mass of 10rs coin = 7.74g
-                  for ten 10rs coin =7.74*10
+                           for ten 10rs coin =7.74*10
                   total mass of ten 10rs coins=77.4g
                                                                                                                                                      
      TOTAL MASS OF ALL COINS =(48.5+90+77.4)=215.9g
 
+4. Total Volume of container box = 120cm^3
+                        Density of acrylic sheet = 1.8g/cm^3
 
+TOTAL MASS OF CONTAINER BOX = 120*1.8= 216.288g
+  
 
-2.Volume of one coin of 5 Rupee coin = (4/3)*Pi*(1.15)^3 = 6.37cm^3
-where radius = 1.15cm
+7.Volume of right side of box = (10*3) = 
 
-3.Volume of one coin of 10 Rupee coin = (4/3)*Pi*(1.35)^3 = 10.30cm^3
-where radius = 1,35cm
+8.Volume of left side of box = (10*3) = 
 
-For our model we are using 10 coins of specific coin to sort and calculate therefore ;
-
-4.Volume of 10 coins of 1 Rupee coin = 10*11.49 = 114.9cm^3
-
-5.Volume of 10 coins of 5 Rupee coin = 10*6.37 = 63.7cm^3
-
-6.Volume of 10 coins of 10 Rupee coin = 10*10.30 = 103.05cm^3
-
-Volume of container box : 
-
-Formula : Volume of rectangle = (length)*(breadth)
-
-7.Volume of right side of box = (10*3) = 30cm^3
-
-8.Volume of left side of box = (10*3) = 30cm^3
-
-9.Volume of back side of box = (10*3) = 30cm^3
+9.Volume of back side of box = (10*3) = 
 
 10.Volume of 1st front face of box = (8*3) = 24cm*3
 
