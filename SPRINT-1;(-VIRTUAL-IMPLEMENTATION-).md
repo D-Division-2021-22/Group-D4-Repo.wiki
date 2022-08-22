@@ -15,20 +15,26 @@
 
 
 ## Assembly of 3D model.
-![SAVE_20220804_100356-01](https://user-images.githubusercontent.com/105410063/182764138-947c8f37-359c-4525-b896-5dd6026e4e7e.jpeg)
+![SAVE_20220804_100356-01](https://user-images.githubusercontent.com/105410063/182764138-947c8f37-359c-4525-b896-5dd6026e4e7e.jpeg)|
 
-## 5.2 Circuit diagram
 
-##5.3 Flow chart
 
-##5.4 Bill of materials [BOM]
+CALCULATIONS:
 
-##5.5 Motor sizing and calculation : 
+1.Mass of 1rs coin = 4.85g
+for ten 1rs coin =4.85*10
+total mass of ten 1rs coins=48.5g
 
-Formula : Volume of circle = (4/3)*(Pi)*(radius)^3
+2.Mass of 5rs coin = 9g
+for ten 5rs coin =9*10
+total mass of ten 5rs coins=90g
 
-1.Volume of one coin of 1 Rupee coin = (4/3)*Pi*(1.4)^3 = 11.49cm^3
-where radius = 1.4cm
+3.Mass of 10rs coin = 7.74g
+for ten 10rs coin =7.74*10
+total mass of ten 10rs coins=77.4g
+TOTAL MASS OF ALL COINS =(48.5+90+77.4)=215.9g
+
+
 
 2.Volume of one coin of 5 Rupee coin = (4/3)*Pi*(1.15)^3 = 6.37cm^3
 where radius = 1.15cm
@@ -91,17 +97,7 @@ Density of acrylic sheet = 7.85g/cm^3
 
                              = (7.85) * (1475.38)
 
-                             =1158.1733g
-
-                             =1.15Kg
-
-20.Mass 0f motor = 10g = 0.01Kg
-
-21.Total mass = mass(container + coins) + (mass of motor)
-
-              =(1.15) + (0.01)
-
-              =1.16Kg
+                     
 
 Formula : Inclined force = (m)*(g)*Sin(theta)
                    
@@ -109,26 +105,21 @@ Formula : Inclined force = (m)*(g)*Sin(theta)
 
                   = 5.684N
 
-According to our design we require an electric DC vibrator motor to vibrate the container box where coins also gets vibrated and releasing of coins takes place. Hence there is no rotary motion from the electric vibrator. As per our model we are using the electric vibrator motor of following specifications:
+According to our design we require an electric vibrator motor to vibrate the container box where coins get vibrated and releasing of coins takes place. Hence there is no rotary motion. As per our model we are using the electric vibrator motor of following specifications:
 
-~ Speed(rpm) = 1200rpm
+~ SPEED(rpm) = 1200rpm
+~ VOLTAGE =5v
+~ CURRENT=35mA
 
-~ Motor rated voltage = 1.5V to 5V
-
-
- IR Sensors :-  
-
-We are using 3 IR Sensors
-
-Information about 1 IR Sensor : 
-
-~ Operating voltage = 3-5V
-
-~ Measuring distance = 2-30cm
-
-~ Weight = 15g
-
-LCD Display
+ADAPATOR SELECTION
+~ Current through Arduino is 200mA
+~ Current through one IR sensor is 200mA
+~ Current through LCD is 2mA
+~ Current through vibrator motor is 35mA 
+TOTAL CURRENT = (200+200*3+2+35)*1.5
+              = 247*1.5
+              =837.5mA
+____ADAPATOR NEEDAD FOR ACTUATORE IS 5V AND 1AMPS______
 
 
 
