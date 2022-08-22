@@ -38,7 +38,8 @@ CALCULATIONS:
 4. Total Volume of container box = 120cm^3
                         Density of acrylic sheet = 1.8g/cm^3
 
-TOTAL MASS OF CONTAINER BOX = 120*1.8= 216.288g
+   
+         TOTAL MASS OF CONTAINER BOX = 120*1.8= 216.288g
   
 
 7.Volume of right side of box = (10*3) = 
