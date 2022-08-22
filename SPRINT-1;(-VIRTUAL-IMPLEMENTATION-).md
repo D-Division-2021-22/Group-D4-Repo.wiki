@@ -84,15 +84,15 @@ ADAPATOR SELECTION
 
 ~ Current through Arduino is 200mA
 
-~ Current through one IR sensor is 200mA
+~ Current through one IR sensor is 20mA
 
 ~ Current through LCD is 2mA
 
 ~ Current through vibrator motor is 35mA
  
-     TOTAL CURRENT = (200+200*3+2+35)*1.5
-              = 247*1.5
-              =837.5mA
+     TOTAL CURRENT = (200+20*3+2+35)*1.5
+              = 297*1.5
+              =445.5mA
 
 
 
