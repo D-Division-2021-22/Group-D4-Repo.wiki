@@ -58,11 +58,7 @@ CALCULATIONS:
 
 10.volume of slide = 58.5cm^3
 
-11.volume of Seperator 1 = (20*4.5*0.4) = 36cm^3
-
-12.volume of Seperator 2 = (16.5*4.5*0.4) = 29.7cm^3
-
-13.
+TOTAL VOLUME OF MODEAL = 120.6+240+240+160+125+150+58.5+360
 
                      
 
