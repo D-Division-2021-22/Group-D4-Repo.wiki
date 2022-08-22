@@ -39,6 +39,7 @@ CALCULATIONS:
      TOTAL MASS OF ALL COINS =(48.5+90+77.4)=215.9g
 
 4. Total Volume of container box = 120cm^3
+
                         Density of acrylic sheet = 1.8g/cm^3
 
    
