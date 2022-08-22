@@ -32,7 +32,8 @@ CALCULATIONS:
 3.Mass of 10rs coin = 7.74g
                   for ten 10rs coin =7.74*10
                   total mass of ten 10rs coins=77.4g
-                  TOTAL MASS OF ALL COINS =(48.5+90+77.4)=215.9g
+                                                                                                                                                     
+     TOTAL MASS OF ALL COINS =(48.5+90+77.4)=215.9g
 
 
 
