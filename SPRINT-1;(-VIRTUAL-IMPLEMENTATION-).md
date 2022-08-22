@@ -42,48 +42,23 @@ CALCULATIONS:
          TOTAL MASS OF CONTAINER BOX = 120*1.8= 216.288g
   
 
-7.Volume of right side of box = (10*3) = 
+5.Volume of right side = (30*20*0.4) = 240cm^3
 
-8.Volume of left side of box = (10*3) = 
+6.Volume of left side = (20*20*0.4) = 160cm^3
 
-9.Volume of back side of box = (10*3) = 
+7.Volume of back side  = (30*30*0.2*1/2(30*10*0.2)) = 150cm^3
 
-10.Volume of 1st front face of box = (8*3) = 24cm*3
+8.Volume of front side  = (30*30*0.2*1/2(30*10*0.2)-(25*5*02)) = 150-25 = 125cm^3
 
-11.Volume of 2nd front face of box = (3*3) = 9cm^3
+9.Volume of base  = (20*30*0.4) = 240cm^3
 
-12.Volume of 3rd front face of box = (8*3) = 24cm^3
+10.volume of slide = 58.5cm^3
 
+11.volume of Seperator 1 = (20*4.5*0.4) = 36cm^3
 
-Volume of base of box =( Volume of square ) * (Volume of 2 triangle )
+12.volume of Seperator 2 = (16.5*4.5*0.4) = 29.7cm^3
 
-Formula : Volume of square = (side)^3
-
-Formula : Volume of triangle = ((1/2)*(base)*(height))
-
-13.Volume of square = (10*10*10) = 1000cm^3
-
-14.Volume of rectangle = (7.19*3) = 21.57cm^3
-
-15.Volume of 2 triangles = 2((1/2)*(3.5)*(7.19)) = 25.16cm^3
-
-14.Volume of total coins = 281.65cm^3
-
-15.Volume of container = 1193.73cm^3
-
-16.Total volume = (volume of coins) + (Volume of container)
-
-17.Total volume = (281.65) + (1193.73)
-
-18.Total volume = 1475.38cm^3
-
-Formula : Mass = (density) * (Volume)
-
-Density of acrylic sheet = 7.85g/cm^3
-
-19.Mass (container + coins ) = (density) * (volume)
-
-                             = (7.85) * (1475.38)
+13.
 
                      
 
