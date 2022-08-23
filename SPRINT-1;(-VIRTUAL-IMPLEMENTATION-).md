@@ -58,7 +58,15 @@ CALCULATIONS:
 
 10.volume of slide = 58.5cm^3
 
-TOTAL VOLUME OF MODEAL = 120.6+240+240+160+125+150+58.5+360
+11.volume of base plate = (40*45*2) = 3,600cm^3
+
+     density of wood = 0.5g/cm^3
+
+     TOTAL MASS OF BASE PLATE = 3,600*0.5=1,800g
+
+TOTAL VOLUME OF MODEAL = 120.6+240+240+160+125+150+58.5 = 2,219.4cm^3  
+
+TOTAL MASS OF THE MODEAL = 2,219*1.8 = 3994.2
 
                      
 
